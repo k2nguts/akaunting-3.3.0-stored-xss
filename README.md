@@ -6,7 +6,6 @@ Akaunting version 3.3.0 suffers from a persistent cross-site scripting vulnerabi
 - **Affected version:** Akaunting 3.3.0
 - **Vulnerability class:** Stored / Persistent XSS (CWE-79)
 - **Advisory:** [Packet Storm — Akaunting 3.3.0 Items Import Cross Site Scripting](https://packetstorm.news/files/id/242036)
-- **Author:** Kaan Aydın ([kaanaydin2003@gmail.com](mailto:kaanaydin2003@gmail.com))
 
 ## Summary
 
